@@ -1,13 +1,35 @@
 Group members 
 Group Name: Star Booking 
 Lorena Sheremeti , Irida Osmani, Serxhio Mustafaj, Ardit Cepi 
+
+Wiki 1 
+Date March 28 
+Decisions Made:
+Project idea discussed, git hub accounts created
+
+Wiki 2
 Date:April 4
-
 Decisions Made: 
-Tasks Assigned:
-
+Tasks assigned:
 Serxhio Mustafaj - Project description
 Ardit Çepi - Product Description
 Lorena Sheremeti -Requirement (part 1)
 Irida Osmani - Requirement (part 2)
 The work for next week.
+
+Wiki 3
+Date April 11
+Tasks made: 
+Serxhio Mustafaj - Project description
+Ardit Çepi - Product description
+Lorena Sheremeti -Functional requirements
+Irida Osmani - Meeting Reports
+The work for next week.
+
+Wiki 4
+Date April 18
+Tasks made 
+Serxhio Mustafaj - Sketching designs 
+Ardit Çepi - Meeting reports
+Lorena Sheremeti - Non - Functional requirements
+Irida Osmani - User Stories
