@@ -33,3 +33,11 @@ Serxhio Mustafaj - Sketching designs
 Ardit Çepi - Meeting reports
 Lorena Sheremeti - Non - Functional requirements
 Irida Osmani - User Stories
+
+Wiki 5
+Date April 25
+Tasks made
+Serxhio Mustafaj -Meeting reports
+Ardit Çepi - Use cases
+Lorena Sheremeti - Scenarios part 2
+Irida Osmani - Scenarios part 1
