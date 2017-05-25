@@ -41,3 +41,10 @@ Serxhio Mustafaj -Meeting reports
 Ardit Çepi - Use cases
 Lorena Sheremeti - Scenarios part 2
 Irida Osmani - Scenarios part 1
+
+Wiki 6
+Lorena Sheremeti - remade Use Cases, activity diagrams, sequence diagrams
+Irida Osmani- Use case Diagrams 
+
+ Wiki 7
+Lorena Sheremeti - Remade use case diagrams , completed sequence diagrams 
