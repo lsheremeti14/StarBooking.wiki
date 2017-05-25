@@ -43,8 +43,11 @@ Lorena Sheremeti - Scenarios part 2
 Irida Osmani - Scenarios part 1
 
 Wiki 6
+Date May 23
+Tasks Made:
 Lorena Sheremeti - remade Use Cases, activity diagrams, sequence diagrams
 Irida Osmani- Use case Diagrams 
 
  Wiki 7
+Tasks made:
 Lorena Sheremeti - Remade use case diagrams , completed sequence diagrams 
