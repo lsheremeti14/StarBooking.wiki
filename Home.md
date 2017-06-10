@@ -47,7 +47,24 @@ Date May 23
 Tasks Made:
 Lorena Sheremeti - remade Use Cases, activity diagrams, sequence diagrams
 Irida Osmani- Use case Diagrams 
+Serxhio Mustafaj – Started the code
 
  Wiki 7
+Date May 27
 Tasks made:
-Lorena Sheremeti - Remade use case diagrams , completed sequence diagrams 
+Lorena Sheremeti - Remade use case diagrams , completed sequence diagrams Lorena Sheremeti -
+Irida Osmani – working with the application
+Ardit Cepi – State diagrams
+Serxhio Mustafaj –Collaboration Diagrams
+
+Wiki 8
+Date June 06
+Tasks made:
+Irida Osmani & Lorena Sheremeti – continue to work with the application
+Ardit Cepi – class Diagrams
+Serxhio Mustafaj – dfd diagrams
+
+Wiki 9 
+Date June 06
+Everything checked and finished!
+
